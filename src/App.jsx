@@ -31,7 +31,7 @@ const GROUPS = {
   L:['Inglaterra','Croacia','Panamá','Ghana'],
 };
 const LETTERS = Object.keys(GROUPS);
-const STORE_KEY = 'quiniela-wc2026-v1';
+const STORE_KEY = 'pronostico-wc2026-v1';
 
 // ---- Official knockout structure (matches 73–104) ----
 // pos: group position (1=winner, 2=runner-up). third: best-3rd slot. win/lose: feeder match.
@@ -374,7 +374,7 @@ export default function App(){
     );
   }
 
-  if(!loaded) return (<div className="wc"><style>{CSS}</style><div className="splash">Cargando tu quiniela…</div></div>);
+  if(!loaded) return (<div className="wc"><style>{CSS}</style><div className="splash">Cargando tu pronóstico…</div></div>);
 
   // guard: bracket/champion need 8 thirds
   const bracketReady = allGroupsDone && enoughThirds;
@@ -486,7 +486,7 @@ export default function App(){
                 <span className="pr">{s.label}</span>
                 <span className="po">venció a <span className="flag">{FLAG[s.opp]}</span> {s.opp}</span>
               </div>))}
-            <p className="intro" style={{marginTop:16}}>Cuando ruede el balón el 11 de junio podrás comparar tu quiniela con la realidad. ¡Suerte! ⚽</p>
+            <p className="intro" style={{marginTop:16}}>Cuando ruede el balón el 11 de junio podrás comparar tu pronóstico con la realidad. ¡Suerte! ⚽</p>
           </>);
         })()}
 
